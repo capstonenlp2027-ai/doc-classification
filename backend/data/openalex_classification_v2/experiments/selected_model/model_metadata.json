@@ -1,0 +1,249 @@
+{
+  "model_name": "OpenAlex v2 26-Field TF-IDF + LinearSVC (linear_svc_c_1.0)",
+  "dataset_version": "v2",
+  "experiment_name": "linear_svc_c_1.0",
+  "algorithm": "TfidfVectorizer + LinearSVC",
+  "artifact_version": "2.0.0-exp",
+  "trained_and_frozen_at": "2026-12-29T08:36:35.966877+00:00",
+  "selected_using": "val_split.jsonl ONLY (primary metric: f1_macro)",
+  "test_split_used_in_training_or_selection": false,
+  "random_seed": 42,
+  "training_sample_count": 18200,
+  "validation_sample_count": 3900,
+  "vocabulary_size": 30000,
+  "feature_matrix_shape": [
+    18200,
+    30000
+  ],
+  "category_count": 26,
+  "classes": [
+    "oa_field_11",
+    "oa_field_12",
+    "oa_field_13",
+    "oa_field_14",
+    "oa_field_15",
+    "oa_field_16",
+    "oa_field_17",
+    "oa_field_18",
+    "oa_field_19",
+    "oa_field_20",
+    "oa_field_21",
+    "oa_field_22",
+    "oa_field_23",
+    "oa_field_24",
+    "oa_field_25",
+    "oa_field_26",
+    "oa_field_27",
+    "oa_field_28",
+    "oa_field_29",
+    "oa_field_30",
+    "oa_field_31",
+    "oa_field_32",
+    "oa_field_33",
+    "oa_field_34",
+    "oa_field_35",
+    "oa_field_36"
+  ],
+  "ordered_classes_by_field_id": [
+    "oa_field_11",
+    "oa_field_12",
+    "oa_field_13",
+    "oa_field_14",
+    "oa_field_15",
+    "oa_field_16",
+    "oa_field_17",
+    "oa_field_18",
+    "oa_field_19",
+    "oa_field_20",
+    "oa_field_21",
+    "oa_field_22",
+    "oa_field_23",
+    "oa_field_24",
+    "oa_field_25",
+    "oa_field_26",
+    "oa_field_27",
+    "oa_field_28",
+    "oa_field_29",
+    "oa_field_30",
+    "oa_field_31",
+    "oa_field_32",
+    "oa_field_33",
+    "oa_field_34",
+    "oa_field_35",
+    "oa_field_36"
+  ],
+  "label_mapping": {
+    "oa_field_11": "Agricultural and Biological Sciences",
+    "oa_field_12": "Arts and Humanities",
+    "oa_field_13": "Biochemistry, Genetics and Molecular Biology",
+    "oa_field_14": "Business, Management and Accounting",
+    "oa_field_15": "Chemical Engineering",
+    "oa_field_16": "Chemistry",
+    "oa_field_17": "Computer Science",
+    "oa_field_18": "Decision Sciences",
+    "oa_field_19": "Earth and Planetary Sciences",
+    "oa_field_20": "Economics, Econometrics and Finance",
+    "oa_field_21": "Energy",
+    "oa_field_22": "Engineering",
+    "oa_field_23": "Environmental Science",
+    "oa_field_24": "Immunology and Microbiology",
+    "oa_field_25": "Materials Science",
+    "oa_field_26": "Mathematics",
+    "oa_field_27": "Medicine",
+    "oa_field_28": "Neuroscience",
+    "oa_field_29": "Nursing",
+    "oa_field_30": "Pharmacology, Toxicology and Pharmaceutics",
+    "oa_field_31": "Physics and Astronomy",
+    "oa_field_32": "Psychology",
+    "oa_field_33": "Social Sciences",
+    "oa_field_34": "Veterinary",
+    "oa_field_35": "Dentistry",
+    "oa_field_36": "Health Professions"
+  },
+  "domain_mapping": {
+    "oa_field_11": {
+      "domain_id": "1",
+      "domain_name": "Life Sciences"
+    },
+    "oa_field_12": {
+      "domain_id": "2",
+      "domain_name": "Social Sciences"
+    },
+    "oa_field_13": {
+      "domain_id": "1",
+      "domain_name": "Life Sciences"
+    },
+    "oa_field_14": {
+      "domain_id": "2",
+      "domain_name": "Social Sciences"
+    },
+    "oa_field_15": {
+      "domain_id": "3",
+      "domain_name": "Physical Sciences"
+    },
+    "oa_field_16": {
+      "domain_id": "3",
+      "domain_name": "Physical Sciences"
+    },
+    "oa_field_17": {
+      "domain_id": "3",
+      "domain_name": "Physical Sciences"
+    },
+    "oa_field_18": {
+      "domain_id": "2",
+      "domain_name": "Social Sciences"
+    },
+    "oa_field_19": {
+      "domain_id": "3",
+      "domain_name": "Physical Sciences"
+    },
+    "oa_field_20": {
+      "domain_id": "2",
+      "domain_name": "Social Sciences"
+    },
+    "oa_field_21": {
+      "domain_id": "3",
+      "domain_name": "Physical Sciences"
+    },
+    "oa_field_22": {
+      "domain_id": "3",
+      "domain_name": "Physical Sciences"
+    },
+    "oa_field_23": {
+      "domain_id": "3",
+      "domain_name": "Physical Sciences"
+    },
+    "oa_field_24": {
+      "domain_id": "1",
+      "domain_name": "Life Sciences"
+    },
+    "oa_field_25": {
+      "domain_id": "3",
+      "domain_name": "Physical Sciences"
+    },
+    "oa_field_26": {
+      "domain_id": "3",
+      "domain_name": "Physical Sciences"
+    },
+    "oa_field_27": {
+      "domain_id": "4",
+      "domain_name": "Health Sciences"
+    },
+    "oa_field_28": {
+      "domain_id": "1",
+      "domain_name": "Life Sciences"
+    },
+    "oa_field_29": {
+      "domain_id": "4",
+      "domain_name": "Health Sciences"
+    },
+    "oa_field_30": {
+      "domain_id": "1",
+      "domain_name": "Life Sciences"
+    },
+    "oa_field_31": {
+      "domain_id": "3",
+      "domain_name": "Physical Sciences"
+    },
+    "oa_field_32": {
+      "domain_id": "2",
+      "domain_name": "Social Sciences"
+    },
+    "oa_field_33": {
+      "domain_id": "2",
+      "domain_name": "Social Sciences"
+    },
+    "oa_field_34": {
+      "domain_id": "4",
+      "domain_name": "Health Sciences"
+    },
+    "oa_field_35": {
+      "domain_id": "4",
+      "domain_name": "Health Sciences"
+    },
+    "oa_field_36": {
+      "domain_id": "4",
+      "domain_name": "Health Sciences"
+    }
+  },
+  "tfidf_config": {
+    "max_features": 30000,
+    "ngram_range": [
+      1,
+      2
+    ],
+    "min_df": 2,
+    "max_df": 0.9,
+    "sublinear_tf": true,
+    "lowercase": true,
+    "strip_accents": "unicode",
+    "stop_words": "english",
+    "token_pattern": "(?u)\\b[A-Za-z0-9][A-Za-z0-9\\-\\./]*[A-Za-z0-9]\\b|\\b[A-Za-z0-9]{2,}\\b"
+  },
+  "classifier_config": {
+    "C": 1.0,
+    "class_weight": "balanced",
+    "max_iter": 2000,
+    "random_state": 42
+  },
+  "convergence": {
+    "converged": true,
+    "iterations_used": 36,
+    "warnings": []
+  },
+  "validation_metrics": {
+    "accuracy": 0.817436,
+    "precision_macro": 0.817982,
+    "recall_macro": 0.817436,
+    "f1_macro": 0.817046,
+    "precision_weighted": 0.817982,
+    "recall_weighted": 0.817436,
+    "f1_weighted": 0.817046
+  },
+  "weak_supervision_warning": "Metrics measure agreement with OpenAlex `primary_topic.field` metadata (weak supervision), NOT expert human-annotated ground truth. Interdisciplinary papers may legitimately belong to multiple academic fields.",
+  "artifacts": {
+    "vectorizer": "tfidf_vectorizer.joblib",
+    "model": "classifier.joblib",
+    "metadata": "model_metadata.json"
+  }
+}

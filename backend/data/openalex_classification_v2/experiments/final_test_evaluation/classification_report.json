@@ -1,0 +1,304 @@
+{
+  "evaluated_at": "2026-12-29T08:36:38.358293+00:00",
+  "model_name": "OpenAlex v2 26-Field TF-IDF + LinearSVC (linear_svc_c_1.0)",
+  "field_order": [
+    "oa_field_11",
+    "oa_field_12",
+    "oa_field_13",
+    "oa_field_14",
+    "oa_field_15",
+    "oa_field_16",
+    "oa_field_17",
+    "oa_field_18",
+    "oa_field_19",
+    "oa_field_20",
+    "oa_field_21",
+    "oa_field_22",
+    "oa_field_23",
+    "oa_field_24",
+    "oa_field_25",
+    "oa_field_26",
+    "oa_field_27",
+    "oa_field_28",
+    "oa_field_29",
+    "oa_field_30",
+    "oa_field_31",
+    "oa_field_32",
+    "oa_field_33",
+    "oa_field_34",
+    "oa_field_35",
+    "oa_field_36"
+  ],
+  "metrics": {
+    "accuracy": 0.797949,
+    "precision_macro": 0.797948,
+    "recall_macro": 0.797949,
+    "f1_macro": 0.797253,
+    "precision_weighted": 0.797948,
+    "recall_weighted": 0.797949,
+    "f1_weighted": 0.797253
+  },
+  "per_field_metrics": {
+    "oa_field_11": {
+      "field_id": "11",
+      "display_name": "Agricultural and Biological Sciences",
+      "domain_id": "1",
+      "domain_name": "Life Sciences",
+      "precision": 0.738562,
+      "recall": 0.753333,
+      "f1_score": 0.745875,
+      "support": 150
+    },
+    "oa_field_12": {
+      "field_id": "12",
+      "display_name": "Arts and Humanities",
+      "domain_id": "2",
+      "domain_name": "Social Sciences",
+      "precision": 0.727848,
+      "recall": 0.766667,
+      "f1_score": 0.746753,
+      "support": 150
+    },
+    "oa_field_13": {
+      "field_id": "13",
+      "display_name": "Biochemistry, Genetics and Molecular Biology",
+      "domain_id": "1",
+      "domain_name": "Life Sciences",
+      "precision": 0.741935,
+      "recall": 0.766667,
+      "f1_score": 0.754098,
+      "support": 150
+    },
+    "oa_field_14": {
+      "field_id": "14",
+      "display_name": "Business, Management and Accounting",
+      "domain_id": "2",
+      "domain_name": "Social Sciences",
+      "precision": 0.735849,
+      "recall": 0.78,
+      "f1_score": 0.757282,
+      "support": 150
+    },
+    "oa_field_15": {
+      "field_id": "15",
+      "display_name": "Chemical Engineering",
+      "domain_id": "3",
+      "domain_name": "Physical Sciences",
+      "precision": 0.828025,
+      "recall": 0.866667,
+      "f1_score": 0.846906,
+      "support": 150
+    },
+    "oa_field_16": {
+      "field_id": "16",
+      "display_name": "Chemistry",
+      "domain_id": "3",
+      "domain_name": "Physical Sciences",
+      "precision": 0.79562,
+      "recall": 0.726667,
+      "f1_score": 0.759582,
+      "support": 150
+    },
+    "oa_field_17": {
+      "field_id": "17",
+      "display_name": "Computer Science",
+      "domain_id": "3",
+      "domain_name": "Physical Sciences",
+      "precision": 0.79878,
+      "recall": 0.873333,
+      "f1_score": 0.834395,
+      "support": 150
+    },
+    "oa_field_18": {
+      "field_id": "18",
+      "display_name": "Decision Sciences",
+      "domain_id": "2",
+      "domain_name": "Social Sciences",
+      "precision": 0.809859,
+      "recall": 0.766667,
+      "f1_score": 0.787671,
+      "support": 150
+    },
+    "oa_field_19": {
+      "field_id": "19",
+      "display_name": "Earth and Planetary Sciences",
+      "domain_id": "3",
+      "domain_name": "Physical Sciences",
+      "precision": 0.828767,
+      "recall": 0.806667,
+      "f1_score": 0.817568,
+      "support": 150
+    },
+    "oa_field_20": {
+      "field_id": "20",
+      "display_name": "Economics, Econometrics and Finance",
+      "domain_id": "2",
+      "domain_name": "Social Sciences",
+      "precision": 0.741935,
+      "recall": 0.766667,
+      "f1_score": 0.754098,
+      "support": 150
+    },
+    "oa_field_21": {
+      "field_id": "21",
+      "display_name": "Energy",
+      "domain_id": "3",
+      "domain_name": "Physical Sciences",
+      "precision": 0.838926,
+      "recall": 0.833333,
+      "f1_score": 0.83612,
+      "support": 150
+    },
+    "oa_field_22": {
+      "field_id": "22",
+      "display_name": "Engineering",
+      "domain_id": "3",
+      "domain_name": "Physical Sciences",
+      "precision": 0.788321,
+      "recall": 0.72,
+      "f1_score": 0.752613,
+      "support": 150
+    },
+    "oa_field_23": {
+      "field_id": "23",
+      "display_name": "Environmental Science",
+      "domain_id": "3",
+      "domain_name": "Physical Sciences",
+      "precision": 0.765517,
+      "recall": 0.74,
+      "f1_score": 0.752542,
+      "support": 150
+    },
+    "oa_field_24": {
+      "field_id": "24",
+      "display_name": "Immunology and Microbiology",
+      "domain_id": "1",
+      "domain_name": "Life Sciences",
+      "precision": 0.846154,
+      "recall": 0.806667,
+      "f1_score": 0.825939,
+      "support": 150
+    },
+    "oa_field_25": {
+      "field_id": "25",
+      "display_name": "Materials Science",
+      "domain_id": "3",
+      "domain_name": "Physical Sciences",
+      "precision": 0.736486,
+      "recall": 0.726667,
+      "f1_score": 0.731544,
+      "support": 150
+    },
+    "oa_field_26": {
+      "field_id": "26",
+      "display_name": "Mathematics",
+      "domain_id": "3",
+      "domain_name": "Physical Sciences",
+      "precision": 0.792453,
+      "recall": 0.84,
+      "f1_score": 0.815534,
+      "support": 150
+    },
+    "oa_field_27": {
+      "field_id": "27",
+      "display_name": "Medicine",
+      "domain_id": "4",
+      "domain_name": "Health Sciences",
+      "precision": 0.758389,
+      "recall": 0.753333,
+      "f1_score": 0.755853,
+      "support": 150
+    },
+    "oa_field_28": {
+      "field_id": "28",
+      "display_name": "Neuroscience",
+      "domain_id": "1",
+      "domain_name": "Life Sciences",
+      "precision": 0.854167,
+      "recall": 0.82,
+      "f1_score": 0.836735,
+      "support": 150
+    },
+    "oa_field_29": {
+      "field_id": "29",
+      "display_name": "Nursing",
+      "domain_id": "4",
+      "domain_name": "Health Sciences",
+      "precision": 0.794872,
+      "recall": 0.826667,
+      "f1_score": 0.810458,
+      "support": 150
+    },
+    "oa_field_30": {
+      "field_id": "30",
+      "display_name": "Pharmacology, Toxicology and Pharmaceutics",
+      "domain_id": "1",
+      "domain_name": "Life Sciences",
+      "precision": 0.853333,
+      "recall": 0.853333,
+      "f1_score": 0.853333,
+      "support": 150
+    },
+    "oa_field_31": {
+      "field_id": "31",
+      "display_name": "Physics and Astronomy",
+      "domain_id": "3",
+      "domain_name": "Physical Sciences",
+      "precision": 0.888112,
+      "recall": 0.846667,
+      "f1_score": 0.866894,
+      "support": 150
+    },
+    "oa_field_32": {
+      "field_id": "32",
+      "display_name": "Psychology",
+      "domain_id": "2",
+      "domain_name": "Social Sciences",
+      "precision": 0.777778,
+      "recall": 0.746667,
+      "f1_score": 0.761905,
+      "support": 150
+    },
+    "oa_field_33": {
+      "field_id": "33",
+      "display_name": "Social Sciences",
+      "domain_id": "2",
+      "domain_name": "Social Sciences",
+      "precision": 0.658915,
+      "recall": 0.566667,
+      "f1_score": 0.609319,
+      "support": 150
+    },
+    "oa_field_34": {
+      "field_id": "34",
+      "display_name": "Veterinary",
+      "domain_id": "4",
+      "domain_name": "Health Sciences",
+      "precision": 0.9125,
+      "recall": 0.973333,
+      "f1_score": 0.941935,
+      "support": 150
+    },
+    "oa_field_35": {
+      "field_id": "35",
+      "display_name": "Dentistry",
+      "domain_id": "4",
+      "domain_name": "Health Sciences",
+      "precision": 0.986486,
+      "recall": 0.973333,
+      "f1_score": 0.979866,
+      "support": 150
+    },
+    "oa_field_36": {
+      "field_id": "36",
+      "display_name": "Health Professions",
+      "domain_id": "4",
+      "domain_name": "Health Sciences",
+      "precision": 0.747059,
+      "recall": 0.846667,
+      "f1_score": 0.79375,
+      "support": 150
+    }
+  },
+  "weak_supervision_warning": "Metrics measure agreement with OpenAlex `primary_topic.field` metadata (weak supervision), NOT expert human-annotated ground truth. Interdisciplinary papers may legitimately belong to multiple academic fields."
+}

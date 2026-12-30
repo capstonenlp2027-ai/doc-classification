@@ -1,0 +1,27 @@
+{
+  "evaluation_completed": true,
+  "evaluated_at": "2026-12-29T08:36:38.358293+00:00",
+  "dataset_version": "v2",
+  "model_name": "OpenAlex v2 26-Field TF-IDF + LinearSVC (linear_svc_c_1.0)",
+  "experiment_name": "linear_svc_c_1.0",
+  "algorithm": "TfidfVectorizer + LinearSVC",
+  "artifact_version": "2.0.0-exp",
+  "test_split_used_in_training_or_selection": false,
+  "vectorizer_refitted": false,
+  "vocabulary_size": 30000,
+  "test_records": {
+    "total": 3900,
+    "correct": 3112,
+    "incorrect": 788
+  },
+  "metrics": {
+    "accuracy": 0.797949,
+    "precision_macro": 0.797948,
+    "recall_macro": 0.797949,
+    "f1_macro": 0.797253,
+    "precision_weighted": 0.797948,
+    "recall_weighted": 0.797949,
+    "f1_weighted": 0.797253
+  },
+  "weak_supervision_warning": "Metrics measure agreement with OpenAlex `primary_topic.field` metadata (weak supervision), NOT expert human-annotated ground truth. Interdisciplinary papers may legitimately belong to multiple academic fields."
+}
