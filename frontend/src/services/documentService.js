@@ -104,7 +104,7 @@ export function uploadDocument(file, onProgress) {
     xhr.addEventListener("error", () => {
       reject(
         new ApiError(
-          "Network error while uploading. Confirm Flask is running on port 5000.",
+          "Network error while uploading. Cannot reach the backend server. Please try again.",
           { status: 0, code: "NETWORK_ERROR" }
         )
       );

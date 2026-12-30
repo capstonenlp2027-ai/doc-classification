@@ -1,5 +1,7 @@
-const API_BASE_URL =
-  import.meta.env.VITE_API_BASE_URL || "http://127.0.0.1:5000/api";
+const API_ORIGIN = (
+  import.meta.env.VITE_API_URL || "http://127.0.0.1:5000"
+).replace(/\/+$/, "");
+const API_BASE_URL = `${API_ORIGIN}/api`;
 
 export class ApiError extends Error {
   constructor(message, { status = 0, code = "API_ERROR" } = {}) {
@@ -29,7 +31,7 @@ export async function apiRequest(endpoint, options = {}) {
     });
   } catch {
     throw new ApiError(
-      "Cannot reach the Flask backend server. Make sure it is running on port 5000.",
+      "Cannot reach the backend server. Please try again.",
       { status: 0, code: "NETWORK_ERROR" }
     );
   }
