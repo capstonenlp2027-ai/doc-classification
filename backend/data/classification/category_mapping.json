@@ -1,0 +1,53 @@
+{
+  "dataset_source": "Cornell University arXiv Metadata (Official arXiv API / Kaggle Cornell-University/arxiv)",
+  "license": "CC0: Public Domain (arXiv metadata snapshot)",
+  "mapping_policy": "primary_category_only_unambiguous",
+  "description": "Maps official arXiv category codes 1-to-1 to the 9 seeded broad categories in backend/migrations/001_initial_schema.sql. Uses each paper's PRIMARY category (first listed code) and rejects papers whose primary code is outside this map or cross-listed ambiguously when strict mode is enabled.",
+  "categories": {
+    "cs.LG": {
+      "label": "cs.LG",
+      "display_name": "Machine Learning",
+      "arxiv_codes": ["cs.LG"]
+    },
+    "cs.CL": {
+      "label": "cs.CL",
+      "display_name": "Natural Language Processing",
+      "arxiv_codes": ["cs.CL"]
+    },
+    "cs.CV": {
+      "label": "cs.CV",
+      "display_name": "Computer Vision",
+      "arxiv_codes": ["cs.CV"]
+    },
+    "cs.CR": {
+      "label": "cs.CR",
+      "display_name": "Cryptography & Security",
+      "arxiv_codes": ["cs.CR"]
+    },
+    "cs.SE": {
+      "label": "cs.SE",
+      "display_name": "Software Engineering",
+      "arxiv_codes": ["cs.SE"]
+    },
+    "cs.DB": {
+      "label": "cs.DB",
+      "display_name": "Databases",
+      "arxiv_codes": ["cs.DB"]
+    },
+    "cs.RO": {
+      "label": "cs.RO",
+      "display_name": "Robotics",
+      "arxiv_codes": ["cs.RO"]
+    },
+    "quant-ph": {
+      "label": "quant-ph",
+      "display_name": "Quantum Physics",
+      "arxiv_codes": ["quant-ph"]
+    },
+    "q-bio.QM": {
+      "label": "q-bio.QM",
+      "display_name": "Quantitative Biology",
+      "arxiv_codes": ["q-bio.QM"]
+    }
+  }
+}

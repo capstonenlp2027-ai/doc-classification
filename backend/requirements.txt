@@ -1,0 +1,33 @@
+# Core Flask Backend Dependencies
+Flask>=3.0.0,<4.0.0
+flask-cors>=4.0.0,<6.0.0
+python-dotenv>=1.0.0,<2.0.0
+
+# Phase 2: Supabase PostgreSQL & Storage
+supabase>=2.10.0,<3.0.0
+
+# Phase 3: PDF Text Extraction & NLP Preprocessing
+PyMuPDF>=1.24.0,<2.0.0
+nltk>=3.8.1,<4.0.0
+
+# Phase 4: E5 Semantic Embeddings (CPU-friendly)
+# Tip on Windows: install CPU-only torch first to save ~1.5 GB disk space:
+#   pip install torch --index-url https://download.pytorch.org/whl/cpu
+numpy>=1.26.0,<3.0.0
+torch>=2.2.0,<3.0.0
+sentence-transformers>=3.0.0,<6.0.0
+
+# Phase 5: FAISS Vector Similarity Index (CPU)
+faiss-cpu>=1.8.0,<2.0.0
+
+# Phase 6: BM25 Keyword Search
+rank-bm25>=0.2.2,<0.3.0
+
+# Phase 10: Evaluation Visualization (Confusion Matrix PNG)
+matplotlib>=3.8.0,<4.0.0
+
+# Phase 13: Groq API SDK for Research Assistant (RAG)
+groq>=0.11.0,<2.0.0
+
+# Testing
+pytest>=8.0.0,<9.0.0

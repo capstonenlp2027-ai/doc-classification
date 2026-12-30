@@ -1,0 +1,264 @@
+{
+  "dataset_source": "OpenAlex Works & Fields API (https://api.openalex.org/fields?per-page=50)",
+  "license": "CC0 1.0 Universal (OpenAlex metadata)",
+  "mapping_policy": "primary_topic_field_id_only_unambiguous",
+  "description": "Maps all 4 official OpenAlex domains and 26 academic fields to stable unique classification labels (`oa_field_<id>`). Compatible with dataset_service.load_category_mapping() and ClassificationPredictionService without modifying the existing 9-category arXiv mapping.",
+  "domains": {
+    "1": {
+      "domain_id": "1",
+      "openalex_domain_url": "https://openalex.org/domains/1",
+      "display_name": "Life Sciences"
+    },
+    "2": {
+      "domain_id": "2",
+      "openalex_domain_url": "https://openalex.org/domains/2",
+      "display_name": "Social Sciences"
+    },
+    "3": {
+      "domain_id": "3",
+      "openalex_domain_url": "https://openalex.org/domains/3",
+      "display_name": "Physical Sciences"
+    },
+    "4": {
+      "domain_id": "4",
+      "openalex_domain_url": "https://openalex.org/domains/4",
+      "display_name": "Health Sciences"
+    }
+  },
+  "categories": {
+    "oa_field_11": {
+      "label": "oa_field_11",
+      "field_id": "11",
+      "openalex_field_url": "https://openalex.org/fields/11",
+      "display_name": "Agricultural and Biological Sciences",
+      "domain_id": "1",
+      "openalex_domain_url": "https://openalex.org/domains/1",
+      "domain_name": "Life Sciences"
+    },
+    "oa_field_12": {
+      "label": "oa_field_12",
+      "field_id": "12",
+      "openalex_field_url": "https://openalex.org/fields/12",
+      "display_name": "Arts and Humanities",
+      "domain_id": "2",
+      "openalex_domain_url": "https://openalex.org/domains/2",
+      "domain_name": "Social Sciences"
+    },
+    "oa_field_13": {
+      "label": "oa_field_13",
+      "field_id": "13",
+      "openalex_field_url": "https://openalex.org/fields/13",
+      "display_name": "Biochemistry, Genetics and Molecular Biology",
+      "domain_id": "1",
+      "openalex_domain_url": "https://openalex.org/domains/1",
+      "domain_name": "Life Sciences"
+    },
+    "oa_field_14": {
+      "label": "oa_field_14",
+      "field_id": "14",
+      "openalex_field_url": "https://openalex.org/fields/14",
+      "display_name": "Business, Management and Accounting",
+      "domain_id": "2",
+      "openalex_domain_url": "https://openalex.org/domains/2",
+      "domain_name": "Social Sciences"
+    },
+    "oa_field_15": {
+      "label": "oa_field_15",
+      "field_id": "15",
+      "openalex_field_url": "https://openalex.org/fields/15",
+      "display_name": "Chemical Engineering",
+      "domain_id": "3",
+      "openalex_domain_url": "https://openalex.org/domains/3",
+      "domain_name": "Physical Sciences"
+    },
+    "oa_field_16": {
+      "label": "oa_field_16",
+      "field_id": "16",
+      "openalex_field_url": "https://openalex.org/fields/16",
+      "display_name": "Chemistry",
+      "domain_id": "3",
+      "openalex_domain_url": "https://openalex.org/domains/3",
+      "domain_name": "Physical Sciences"
+    },
+    "oa_field_17": {
+      "label": "oa_field_17",
+      "field_id": "17",
+      "openalex_field_url": "https://openalex.org/fields/17",
+      "display_name": "Computer Science",
+      "domain_id": "3",
+      "openalex_domain_url": "https://openalex.org/domains/3",
+      "domain_name": "Physical Sciences"
+    },
+    "oa_field_18": {
+      "label": "oa_field_18",
+      "field_id": "18",
+      "openalex_field_url": "https://openalex.org/fields/18",
+      "display_name": "Decision Sciences",
+      "domain_id": "2",
+      "openalex_domain_url": "https://openalex.org/domains/2",
+      "domain_name": "Social Sciences"
+    },
+    "oa_field_19": {
+      "label": "oa_field_19",
+      "field_id": "19",
+      "openalex_field_url": "https://openalex.org/fields/19",
+      "display_name": "Earth and Planetary Sciences",
+      "domain_id": "3",
+      "openalex_domain_url": "https://openalex.org/domains/3",
+      "domain_name": "Physical Sciences"
+    },
+    "oa_field_20": {
+      "label": "oa_field_20",
+      "field_id": "20",
+      "openalex_field_url": "https://openalex.org/fields/20",
+      "display_name": "Economics, Econometrics and Finance",
+      "domain_id": "2",
+      "openalex_domain_url": "https://openalex.org/domains/2",
+      "domain_name": "Social Sciences"
+    },
+    "oa_field_21": {
+      "label": "oa_field_21",
+      "field_id": "21",
+      "openalex_field_url": "https://openalex.org/fields/21",
+      "display_name": "Energy",
+      "domain_id": "3",
+      "openalex_domain_url": "https://openalex.org/domains/3",
+      "domain_name": "Physical Sciences"
+    },
+    "oa_field_22": {
+      "label": "oa_field_22",
+      "field_id": "22",
+      "openalex_field_url": "https://openalex.org/fields/22",
+      "display_name": "Engineering",
+      "domain_id": "3",
+      "openalex_domain_url": "https://openalex.org/domains/3",
+      "domain_name": "Physical Sciences"
+    },
+    "oa_field_23": {
+      "label": "oa_field_23",
+      "field_id": "23",
+      "openalex_field_url": "https://openalex.org/fields/23",
+      "display_name": "Environmental Science",
+      "domain_id": "3",
+      "openalex_domain_url": "https://openalex.org/domains/3",
+      "domain_name": "Physical Sciences"
+    },
+    "oa_field_24": {
+      "label": "oa_field_24",
+      "field_id": "24",
+      "openalex_field_url": "https://openalex.org/fields/24",
+      "display_name": "Immunology and Microbiology",
+      "domain_id": "1",
+      "openalex_domain_url": "https://openalex.org/domains/1",
+      "domain_name": "Life Sciences"
+    },
+    "oa_field_25": {
+      "label": "oa_field_25",
+      "field_id": "25",
+      "openalex_field_url": "https://openalex.org/fields/25",
+      "display_name": "Materials Science",
+      "domain_id": "3",
+      "openalex_domain_url": "https://openalex.org/domains/3",
+      "domain_name": "Physical Sciences"
+    },
+    "oa_field_26": {
+      "label": "oa_field_26",
+      "field_id": "26",
+      "openalex_field_url": "https://openalex.org/fields/26",
+      "display_name": "Mathematics",
+      "domain_id": "3",
+      "openalex_domain_url": "https://openalex.org/domains/3",
+      "domain_name": "Physical Sciences"
+    },
+    "oa_field_27": {
+      "label": "oa_field_27",
+      "field_id": "27",
+      "openalex_field_url": "https://openalex.org/fields/27",
+      "display_name": "Medicine",
+      "domain_id": "4",
+      "openalex_domain_url": "https://openalex.org/domains/4",
+      "domain_name": "Health Sciences"
+    },
+    "oa_field_28": {
+      "label": "oa_field_28",
+      "field_id": "28",
+      "openalex_field_url": "https://openalex.org/fields/28",
+      "display_name": "Neuroscience",
+      "domain_id": "1",
+      "openalex_domain_url": "https://openalex.org/domains/1",
+      "domain_name": "Life Sciences"
+    },
+    "oa_field_29": {
+      "label": "oa_field_29",
+      "field_id": "29",
+      "openalex_field_url": "https://openalex.org/fields/29",
+      "display_name": "Nursing",
+      "domain_id": "4",
+      "openalex_domain_url": "https://openalex.org/domains/4",
+      "domain_name": "Health Sciences"
+    },
+    "oa_field_30": {
+      "label": "oa_field_30",
+      "field_id": "30",
+      "openalex_field_url": "https://openalex.org/fields/30",
+      "display_name": "Pharmacology, Toxicology and Pharmaceutics",
+      "domain_id": "1",
+      "openalex_domain_url": "https://openalex.org/domains/1",
+      "domain_name": "Life Sciences"
+    },
+    "oa_field_31": {
+      "label": "oa_field_31",
+      "field_id": "31",
+      "openalex_field_url": "https://openalex.org/fields/31",
+      "display_name": "Physics and Astronomy",
+      "domain_id": "3",
+      "openalex_domain_url": "https://openalex.org/domains/3",
+      "domain_name": "Physical Sciences"
+    },
+    "oa_field_32": {
+      "label": "oa_field_32",
+      "field_id": "32",
+      "openalex_field_url": "https://openalex.org/fields/32",
+      "display_name": "Psychology",
+      "domain_id": "2",
+      "openalex_domain_url": "https://openalex.org/domains/2",
+      "domain_name": "Social Sciences"
+    },
+    "oa_field_33": {
+      "label": "oa_field_33",
+      "field_id": "33",
+      "openalex_field_url": "https://openalex.org/fields/33",
+      "display_name": "Social Sciences",
+      "domain_id": "2",
+      "openalex_domain_url": "https://openalex.org/domains/2",
+      "domain_name": "Social Sciences"
+    },
+    "oa_field_34": {
+      "label": "oa_field_34",
+      "field_id": "34",
+      "openalex_field_url": "https://openalex.org/fields/34",
+      "display_name": "Veterinary",
+      "domain_id": "4",
+      "openalex_domain_url": "https://openalex.org/domains/4",
+      "domain_name": "Health Sciences"
+    },
+    "oa_field_35": {
+      "label": "oa_field_35",
+      "field_id": "35",
+      "openalex_field_url": "https://openalex.org/fields/35",
+      "display_name": "Dentistry",
+      "domain_id": "4",
+      "openalex_domain_url": "https://openalex.org/domains/4",
+      "domain_name": "Health Sciences"
+    },
+    "oa_field_36": {
+      "label": "oa_field_36",
+      "field_id": "36",
+      "openalex_field_url": "https://openalex.org/fields/36",
+      "display_name": "Health Professions",
+      "domain_id": "4",
+      "openalex_domain_url": "https://openalex.org/domains/4",
+      "domain_name": "Health Sciences"
+    }
+  }
+}
