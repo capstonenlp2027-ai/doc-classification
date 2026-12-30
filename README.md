@@ -214,4 +214,5 @@ npm run build
 - **CORS errors in browser:** Ensure the frontend origin (e.g., `http://localhost:5173` locally or `https://your-app.vercel.app` in production) is listed in `CORS_ORIGINS` in `backend/.env` without trailing slashes.
 - **VS Code Port Forwarding / Remote Demos:** If sharing `5173` via VS Code Port Forwarding, also forward port `5000`, set `VITE_API_URL` to the forwarded port `5000` URL (without `/api` or trailing slash), and add the forwarded port `5173` origin to `CORS_ORIGINS`.
 #   d o c - c l a s s i f i c a t i o n  
+ #   d o c - c l a s s i f i c a t i o n  
  
