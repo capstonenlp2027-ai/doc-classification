@@ -52,16 +52,44 @@ def _sync_search_indexes_on_startup(app):
         app.logger.warning("Startup BM25 index sync skipped: %s", exc)
 
 
+def _resolve_cors_origins(app):
+    """Resolve CORS origins dynamically from CORS_ORIGINS env var or app config."""
+    raw = os.environ.get("CORS_ORIGINS")
+    if raw is None:
+        raw = app.config.get("CORS_ORIGINS", "*")
+
+    if isinstance(raw, (list, tuple, set)):
+        cleaned = [str(o).strip().rstrip("/") for o in raw if str(o).strip()]
+        if not cleaned or cleaned == ["*"]:
+            return "*"
+        return cleaned
+
+    text = str(raw or "").strip()
+    if not text or text == "*":
+        return "*"
+
+    origins = [origin.strip().rstrip("/") for origin in text.split(",") if origin.strip()]
+    if not origins or origins == ["*"]:
+        return "*"
+    return origins
+
+
 def create_app(config_class=Config):
     """Flask application factory."""
     app = Flask(__name__)
     app.config.from_object(config_class)
 
-    # Allow React dev server to call /api/* routes
+    cors_origins = _resolve_cors_origins(app)
     CORS(
         app,
-        resources={r"/api/*": {"origins": app.config["CORS_ORIGINS"]}},
-        supports_credentials=True,
+        resources={
+            r"/api/*": {
+                "origins": cors_origins,
+                "methods": ["GET", "POST", "PUT", "PATCH", "DELETE", "OPTIONS"],
+                "allow_headers": ["Content-Type", "Authorization"],
+            }
+        },
+        supports_credentials=(cors_origins != "*"),
     )
 
     # Register blueprints

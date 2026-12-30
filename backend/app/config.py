@@ -12,14 +12,17 @@ class Config:
     HOST = os.getenv("HOST", "127.0.0.1")
     PORT = int(os.getenv("PORT", "5000"))
 
-    # Comma-separated list of allowed frontend origins
-    CORS_ORIGINS = [
-        origin.strip()
-        for origin in os.getenv(
-            "CORS_ORIGINS", "http://localhost:5173,http://127.0.0.1:5173"
-        ).split(",")
-        if origin.strip()
-    ]
+    # Comma-separated list of allowed frontend origins (defaults to '*' when unset)
+    _raw_cors = os.getenv("CORS_ORIGINS", "*").strip()
+    CORS_ORIGINS = (
+        "*"
+        if not _raw_cors or _raw_cors == "*"
+        else [
+            origin.strip().rstrip("/")
+            for origin in _raw_cors.split(",")
+            if origin.strip()
+        ]
+    )
 
     # File upload limit (20 MB)
     MAX_UPLOAD_SIZE_MB = int(os.getenv("MAX_UPLOAD_SIZE_MB", "20"))
