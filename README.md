@@ -120,7 +120,7 @@ OPENALEX_ACTIVE_MODEL=v2
 Copy `frontend/.env.example` to `frontend/.env`:
 
 ```env
-VITE_API_BASE_URL=http://127.0.0.1:5000/api
+VITE_API_URL=http://127.0.0.1:5000
 ```
 
 ---
@@ -197,7 +197,7 @@ npm run build
 
 - **Frontend on Vercel:**
   - Set the Vercel **Root Directory** to `frontend`.
-  - Set `VITE_API_BASE_URL` in Vercel Environment Variables to `https://<your-backend-domain>/api`.
+  - Set `VITE_API_URL` in Vercel Environment Variables to `https://<your-backend-domain>` (without `/api` or a trailing slash).
   - `frontend/vercel.json` is configured with SPA rewrites (`/(.*) -> /index.html`) so client-side routes work on direct loads and refreshes.
 - **Backend on a Container Host:**
   - Run Flask behind Gunicorn with a single worker (`-w 1`) so the in-memory embedding model, FAISS index, and BM25 index stay consistent in one process:
@@ -212,4 +212,6 @@ npm run build
 
 - **Missing environment variables / Retrieval Unavailable:** Confirm `SUPABASE_URL`, `SUPABASE_SERVICE_ROLE_KEY`, `SUPABASE_STORAGE_BUCKET=documents`, and `GROQ_API_KEY` are set in `backend/.env`. Restart `python run.py` so startup index synchronization rebuilds the local FAISS and BM25 indexes from Supabase.
 - **CORS errors in browser:** Ensure the frontend origin (e.g., `http://localhost:5173` locally or `https://your-app.vercel.app` in production) is listed in `CORS_ORIGINS` in `backend/.env` without trailing slashes.
-- **VS Code Port Forwarding / Remote Demos:** If sharing `5173` via VS Code Port Forwarding, also forward port `5000`, set `VITE_API_BASE_URL` to the forwarded port `5000` URL + `/api`, and add the forwarded port `5173` origin to `CORS_ORIGINS`.
+- **VS Code Port Forwarding / Remote Demos:** If sharing `5173` via VS Code Port Forwarding, also forward port `5000`, set `VITE_API_URL` to the forwarded port `5000` URL (without `/api` or trailing slash), and add the forwarded port `5173` origin to `CORS_ORIGINS`.
+#   d o c - c l a s s i f i c a t i o n  
+ 
